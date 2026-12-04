@@ -58,5 +58,5 @@ pareto_report(state)
 #> alternative; epsilon-ties keep their earliest member in design order.
 #> • The estimated frontier is a point estimate without a certificate; the
 #> plausible set and the certified sets carry the guarantee.
-#> paretoinfer 0.1.0, seqbench 0.1.0, R version 4.6.2 (2026-10-29)
+#> paretoinfer 0.1.1, seqbench 0.1.0, R version 4.6.2 (2026-10-29)
 ```

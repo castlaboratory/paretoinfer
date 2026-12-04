@@ -18,12 +18,12 @@ Source:
 
 Leite, A., Ospina, R., & Ferraz, C. (2026). paretoinfer: Sequential
 Identification of Approximately Pareto-Optimal Alternatives under Noise.
-R package version 0.1.0. https://github.com/castlaboratory/paretoinfer
+R package version 0.1.1. https://github.com/castlaboratory/paretoinfer
 
     @Manual{,
       title = {paretoinfer: Sequential Identification of Approximately Pareto-Optimal Alternatives under Noise},
       author = {André Leite and Raydonal Ospina and Cristiano Ferraz},
       year = {2026},
-      note = {R package version 0.1.0},
+      note = {R package version 0.1.1},
       url = {https://github.com/castlaboratory/paretoinfer},
     }
