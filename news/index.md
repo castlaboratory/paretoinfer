@@ -2,6 +2,8 @@
 
 ## paretoinfer 0.1.0
 
+CRAN release: 2026-10-24
+
 First CRAN release.
 
 - [`pareto_design()`](https://castlaboratory.github.io/paretoinfer/reference/pareto_design.md):
